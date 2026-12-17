@@ -10,7 +10,7 @@
 
                          [cheshire "6.2.1"]
                          [commons-codec "1.23.0"]
-                         [compojure "1.7.2"]
+                         [compojure "1.8.0"]
                          [org.bouncycastle/bcpkix-jdk18on "1.86"]
                          [org.openvoxproject/http-client "2.4.1"]
                          [org.openvoxproject/kitchensink "3.5.8" :classifier "test" :scope "test"]
